@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Downloaded/restored data (not source)
+Downloaded to */
+*.raw
+
+# Local config / secrets
+settings.json
+jobs.json
+.env
